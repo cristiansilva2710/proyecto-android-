@@ -1,0 +1,3 @@
+Aprendiz: Cristian Duvan Silva Montenegro
+Evidencia: GA8-220501096-AA2-EV02 - APK (desarrollar módulos móviles según requerimientos del proyecto)
+Repositorio GitHub: https://github.com/cristiansilva2710/proyecto-android-.git
